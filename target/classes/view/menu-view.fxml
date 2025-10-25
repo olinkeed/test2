@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.padaria.estoque.controller.MenuController"
+            prefWidth="700" prefHeight="420"
+            style="-fx-background-color: #fffdf6;">
+    <children>
+        <VBox spacing="20" alignment="CENTER"
+              AnchorPane.topAnchor="30" AnchorPane.leftAnchor="30" AnchorPane.rightAnchor="30">
+            <ImageView fitWidth="110" fitHeight="110">
+                <image>
+                    <Image url="@/images/logo_padaria.png"/>
+                </image>
+            </ImageView>
+
+            <Label text="GERENCIADOR DE ESTOQUE"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Produtos" onAction="#abrirProdutos" prefWidth="150" prefHeight="40"/>
+                <Button text="Fornecedores" onAction="#abrirFornecedores" prefWidth="150" prefHeight="40"/>
+            </HBox>
+
+            <Button text="Sair" onAction="#sair" prefWidth="100" prefHeight="35"/>
+        </VBox>
+    </children>
+</AnchorPane>
